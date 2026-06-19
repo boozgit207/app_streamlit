@@ -1,9 +1,0 @@
-Descriptif des colonnes du dataset :
-
-leaf_length : Variable du dataset (description à préciser selon le contexte).
-leaf_width : Identifiant unique de l'enregistrement.
-stem_diameter : Variable du dataset (description à préciser selon le contexte).
-soil_type : Variable du dataset (description à préciser selon le contexte).
-weather : Variable du dataset (description à préciser selon le contexte).
-pesticide : Identifiant unique de l'enregistrement.
-disease_type : Type de maladie détectée sur la plante.
